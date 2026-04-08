@@ -1,5 +1,5 @@
-import 'package:asif_codes_custom/Responsive/responsive_context_extensions.dart';
 import 'package:asif_codes_custom/core/constants/app_strings.dart';
+import 'package:asif_codes_custom/shared/responsive/responsive_context_extensions.dart';
 // import 'package:asif_codes_custom/core/utils/debouncer.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';

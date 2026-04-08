@@ -1,5 +1,5 @@
-import 'package:asif_codes_custom/Responsive/responsive_context_extensions.dart';
 import 'package:asif_codes_custom/core/theme/app_colors.dart';
+import 'package:asif_codes_custom/shared/responsive/responsive_context_extensions.dart';
 import 'package:flutter/material.dart';
 
 class AppInputDecoration {

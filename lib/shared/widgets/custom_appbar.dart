@@ -1,5 +1,5 @@
-import 'package:asif_codes_custom/Responsive/responsive_context_extensions.dart';
 import 'package:asif_codes_custom/core/constants/app_strings.dart';
+import 'package:asif_codes_custom/shared/responsive/responsive_context_extensions.dart';
 import 'package:flutter/material.dart';
 
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
@@ -85,22 +85,6 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
     final hintColor = colorScheme.onSurface.withOpacity(0.5);
     return Row(
       children: [
-        // // Dropdown area
-        // Row(
-        //   children: [
-        //     Text(
-        //       "All",
-        //       style: TextStyle(
-        //         fontWeight: FontWeight.w600,
-        //         fontSize: 14,
-        //         color: colorScheme.onSurface,
-        //       ),
-        //     ),
-        //     const SizedBox(width: 4),
-        //     Icon(Icons.arrow_drop_down, size: 18, color: colorScheme.onSurface),
-        //   ],
-        // ),
-
         // Search field
         Expanded(
           child: Container(
