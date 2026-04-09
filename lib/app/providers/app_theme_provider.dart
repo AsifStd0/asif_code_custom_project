@@ -1,5 +1,5 @@
-import 'package:asif_codes_custom/core/Storage/unified_local_storage_service_impl.dart';
-import 'package:asif_codes_custom/core/utils/constants.dart';
+import 'package:asif_codes_custom/core/constants/app_constant.dart';
+import 'package:asif_codes_custom/data/datasources/local/storage/unified_local_storage_service_impl.dart';
 import 'package:flutter/foundation.dart';
 
 class AppThemeProvider extends ChangeNotifier {

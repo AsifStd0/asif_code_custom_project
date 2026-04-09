@@ -1,5 +1,5 @@
 import 'package:asif_codes_custom/app/config/app_config.dart';
-import 'package:asif_codes_custom/core/Storage/unified_local_storage_service_impl.dart';
+import 'package:asif_codes_custom/data/datasources/local/storage/unified_local_storage_service_impl.dart';
 import 'package:dio/dio.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
